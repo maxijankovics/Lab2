@@ -1,17 +1,20 @@
 #include <stdio.h>
-#include <math.h> //Why do we need this library?
+#include <math.h>
 
 int main()
 {
-    // declare variables
+    double a, b, c, x1, x2;
 
-    // get user input
+    printf("If your equation is ax^2 + bx + c, write the valors of a, b, c: ");
+    scanf("%lf %lf %lf", &a, &b, &c);
 
-    /* calculate the discriminant   <-- this is a comment for multiple lines
-     the discriminant is: b² - 4ac
-    */
-
-    // according to the value of the discriminant, calculate the roots and print the results
-
+    if ((pow(b, 2) - 4*a*c) < 0) {
+        printf("Imaginary solutions");
+    }
+    else {
+        x1 = (-b + sqrt((pow(b, 2) - 4*a*c))) / (2*a);
+        x2 = (-b - sqrt((pow(b, 2) - 4*a*c))) / (2*a);
+        printf("The valors of x1 and x2 are: %lf\n %lf\n", x1, x2);
+    }
     return 0;
 }

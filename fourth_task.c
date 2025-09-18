@@ -3,24 +3,15 @@
 
 int main()
 {
-    // declare  variable, set its value to 1
+    int num;
+    printf("Please type an integer lower than 20: \n");
+    scanf("%d", &num);
+    
+    while (num <= 20) {
+        printf("Count is in: %d\n", num);
+        num = num +1;
+    }
 
-    // create a while loop that runs while the variable is less than or equal to 20
-    {
-
-        // increment the variable by 1
-
-        // print the value of the variable
-
-    } //this is the end of the body of the while loop, it keeps looping back to the while statement, while the condition is true
-
-    // you can put breakpoints on the closing curly brace of the while loop to see how it loops back to the while statement and checks the condition again
-    // you can also put breakpoints on the increment statement to see how the variable changes each time through the loop
-    // you can add breakpoint by clicking in the margin to the left of the line numbers!
-
-    // when the code stopped at a line you can evaluate the next line by clicking the "step over" button (or pressing F10)
-    // you can also hover your mouse over variables to see their values
-    // you can stop the debugging session by clicking the red square button or resuming the program (green triangle button) or restarting the debugging session (green circular arrow button)
     return 0;
 }
 
